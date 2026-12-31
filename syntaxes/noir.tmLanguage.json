@@ -45,7 +45,7 @@
           ]
         },
         {
-          "match": "\\/\\/.*\n",
+          "match": "\\/\\/.*",
           "name": "comment.line.double-slash.nr"
         }
       ]
